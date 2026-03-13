@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #07111f, #0f2240 55%, #081019);
+}
+
+.stage{
+    padding: 24px;
+}
+
+.download-btn{
+    --w: 250px;
+    --bg1: #5eead4;
+    --bg2: #2563eb;
+    position: relative;
+    width: var(--w);
+    height: 70px;
+    border: 0;
+    border-radius: 24px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    color: #f8fbff;
+    background: linear-gradient(135deg, var(--bg1), var(--bg2));
+    box-shadow: 0 18px 40px rgba(0,15,35,0.35), inset 0 1px 0 rgba(255,255,255,0.3);
+    transition: width 0.55s cubic-bezier(0.68, -0.2, 0.27, 1.2), border-radius 0.55s ease, transform 0.35s ease, box-shadow 0.4s ease;
+}
+.download-btn:active{
+    transform: scale(0.95);
+}
+
+.content{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: 700;
+
+}
+.content i{
+    font-size: 16px;
+}
